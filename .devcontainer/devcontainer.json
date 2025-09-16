@@ -1,0 +1,13 @@
+{
+    "name": "a2a-with-mcp",
+    "image": "ghcr.io/astral-sh/uv:debian",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-python.black-formatter",
+                "ms-python.isort"
+            ]
+        }
+    }
+}

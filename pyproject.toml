@@ -1,0 +1,13 @@
+[project]
+name = "a2a-with-mcp"
+version = "0.1.0"
+description = "Experiments with A2A and MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "a2a-sdk[http-server]==0.3.5",
+    "langchain-mcp-adapters==0.1.9",
+    "langchain[openai]==0.3.27",
+    "langgraph==0.6.7",
+    "mcp[cli]==1.13.1",
+]
